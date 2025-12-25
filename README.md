@@ -1,2 +1,15 @@
-# student-grade-management
-This project is a Java-based Student Grade Management System that helps manage and analyze student academic performance. It runs completely in the console and allows recording marks for 5 fixed subjects. The program calculates averages, assigns grades, identifies class toppers, and generates downloadable report files.  
+# Student Grade Management System
+
+A Java program to store student marks, calculate averages, grades,
+generate reports, and export a PDF.
+
+## Features
+✔ Add students  
+✔ View records  
+✔ Calculate averages  
+✔ Top performers  
+✔ Generate text & PDF report  
+
+## How to Run
+javac Main.java
+java Main
