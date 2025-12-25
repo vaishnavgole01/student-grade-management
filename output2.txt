@@ -1,0 +1,336 @@
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 1
+
+Enter Student Name: Om
+Enter marks (0–100):
+Mathematics: 70
+Science: 75
+English: 67
+History: 79
+Computer: 87
+Student added successfully!
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: Raj
+Enter a number between 1 and 7: 1
+
+Enter Student Name: Raj
+Enter marks (0–100):
+Mathematics: 87
+Science: 85
+English: 48
+History: 74
+Computer: 84
+Student added successfully!
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 1
+
+Enter Student Name: Ram
+Enter marks (0–100):
+Mathematics: 87
+Science: 68
+English: 76
+History: 74
+Computer: 75
+Student added successfully!
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 2
+
+Student Name         Math       Science    English    History    Computer   Average   
+Om                   70.00      75.00      67.00      79.00      87.00      75.60     
+Raj                  87.00      85.00      48.00      74.00      84.00      75.60     
+Ram                  87.00      68.00      76.00      74.00      75.00      76.00     
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 3
+Om :- Average: 75.60 | Grade: B
+Raj :- Average: 75.60 | Grade: B
+Ram :- Average: 76.00 | Grade: B
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 4
+
+=== TOP PERFORMER(S) ===
+Highest Average: 76.00
+Ram | Avg: 76.00 | Grade: B
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 
+Enter a number between 1 and 7: 5
+Report saved as Student_Report.txt
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 6
+
+===== DISPLAYING REPORT =====
+
+===== STUDENT GRADE REPORT =====
+
+Student Name: Om
+Mathematics: 70.0
+Science: 75.0
+English: 67.0
+History: 79.0
+Computer: 87.0
+Average: 75.60
+Grade  : B
+---------------------------------
+Student Name: Raj
+Mathematics: 87.0
+Science: 85.0
+English: 48.0
+History: 74.0
+Computer: 84.0
+Average: 75.60
+Grade  : B
+---------------------------------
+Student Name: Ram
+Mathematics: 87.0
+Science: 68.0
+English: 76.0
+History: 74.0
+Computer: 75.0
+Average: 76.00
+Grade  : B
+---------------------------------
+
+===== TOP PERFORMER(S) =====
+Ram | Avg: 76.00 | Grade: B
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 7
+Thank you for using Grade Management System!
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 1
+
+Enter Student Name: Om
+Enter marks (0–100):
+Mathematics: 70
+Science: 75
+English: 67
+History: 79
+Computer: 87
+Student added successfully!
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: Raj
+Enter a number between 1 and 7: 1
+
+Enter Student Name: Raj
+Enter marks (0–100):
+Mathematics: 87
+Science: 85
+English: 48
+History: 74
+Computer: 84
+Student added successfully!
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 1
+
+Enter Student Name: Ram
+Enter marks (0–100):
+Mathematics: 87
+Science: 68
+English: 76
+History: 74
+Computer: 75
+Student added successfully!
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 2
+
+Student Name         Math       Science    English    History    Computer   Average   
+Om                   70.00      75.00      67.00      79.00      87.00      75.60     
+Raj                  87.00      85.00      48.00      74.00      84.00      75.60     
+Ram                  87.00      68.00      76.00      74.00      75.00      76.00     
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 3
+Om :- Average: 75.60 | Grade: B
+Raj :- Average: 75.60 | Grade: B
+Ram :- Average: 76.00 | Grade: B
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 4
+
+=== TOP PERFORMER(S) ===
+Highest Average: 76.00
+Ram | Avg: 76.00 | Grade: B
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 
+Enter a number between 1 and 7: 5
+Report saved as Student_Report.txt
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 6
+
+===== DISPLAYING REPORT =====
+
+===== STUDENT GRADE REPORT =====
+
+Student Name: Om
+Mathematics: 70.0
+Science: 75.0
+English: 67.0
+History: 79.0
+Computer: 87.0
+Average: 75.60
+Grade  : B
+---------------------------------
+Student Name: Raj
+Mathematics: 87.0
+Science: 85.0
+English: 48.0
+History: 74.0
+Computer: 84.0
+Average: 75.60
+Grade  : B
+---------------------------------
+Student Name: Ram
+Mathematics: 87.0
+Science: 68.0
+English: 76.0
+History: 74.0
+Computer: 75.0
+Average: 76.00
+Grade  : B
+---------------------------------
+
+===== TOP PERFORMER(S) =====
+Ram | Avg: 76.00 | Grade: B
+
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report File
+6. Display Report
+7. Exit
+Enter your choice: 7
+Thank you for using Grade Management System!
